@@ -1,0 +1,40 @@
+
+
+.card5{
+    background-color: rgba(64, 235, 21, 0.932);
+    width: 500px;
+    height: 500px;
+    animation-name: div5;
+    animation-duration: 4s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+    margin: 50px 50px;
+   
+}
+@keyframes div5 {
+    0%{
+        transform: translateX(0) translateX(0);
+        background-color: rgba(64, 235, 21, 0.932);
+    }
+    25%{
+        transform: translateX(1500px) translateY(0);
+        background-color: rgba(235, 178, 21, 0.932);
+    }
+    50%{
+         transform: translateX(1500px) translateY(500px);
+         background-color: pink;
+    }
+    75%{
+         transform: translateX(-10px) translateY(500px);
+         background-color: crimson;
+    }
+    100%{
+        transform: translateX(-10px) translateY(10px);
+        background-color: royalblue;
+    }
+
+}
+
+ 
+
+
